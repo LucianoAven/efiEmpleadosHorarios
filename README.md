@@ -190,7 +190,7 @@ npm install
 **Backend (Puerto 3001):**
 ```bash
 cd API-REST-DB
-npm start
+npm run dev
 ```
 
 **Frontend (Puerto 5173):**
